@@ -1,0 +1,6 @@
+print("Hello! I've heard you'd like to make a story! What's the name of my co-author?")
+name = input("")
+print(f"Ok, {name}, let's make a story!")
+print("Give me a present-tense verb!")
+verb = input("")
+input("*press enter*")
