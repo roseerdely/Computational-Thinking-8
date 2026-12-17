@@ -2,11 +2,13 @@ answer1 = input("You are now 3 years old. What do you want to beg your guardian 
 if answer1 == "park":
     answer2 = input("Do you want to make friends? ")
     if answer2 == "yes":
-        print("You make a friend 3who plays with you for hours, you don't want to say goodbye!")
+        print("You make a friend who plays with you for hours, you don't want to say goodbye!")
     elif answer2 == "no":    
         print("You sit alone until your guardian buys you ice cream. It's a sad day besides the ice cream.")
     elif answer2 == "maybe":
         print("Aw, sorry, you waited too long deciding to play, all the other kids left.")
+    elif answer2 == "no I hate people!":
+        print("Yeah, me too buddy, me too.")
     else:
         print("Child, it's a straight answer, yes or no.")
 
